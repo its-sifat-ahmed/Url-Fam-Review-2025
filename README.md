@@ -11,10 +11,10 @@ Eliminates redirects that cause visitor loss by keeping all actions within one m
 Consolidates multiple tools including funnel builders, scheduling apps, and e-commerce solutions into a single dashboard
 
 🔹 Built-In Conversion Tools
-• Integrated checkout processing for direct sales
-• Appointment booking with calendar synchronization
-• Lead capture through content locking technology
-• Social proof elements and urgency timers
+- Integrated checkout processing for direct sales
+- Appointment booking with calendar synchronization
+- Lead capture through content locking technology
+- Social proof elements and urgency timers
 
 ## Advanced Feature Set
 
